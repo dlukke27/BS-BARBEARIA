@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BS Barbearia | Estilo, Precisão e Tradição em Belo Horizonte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            gold: {
+              400: '#E5B85C',
+              500: '#D4A338',
+              600: '#B58522',
+            },
+            dark: {
+              950: '#09090B',
+              900: '#121215',
+              800: '#1C1C21',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-dark-950 text-zinc-100 font-sans antialiased selection:bg-gold-500 selection:text-dark-950">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 z-50 bg-dark-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-500 flex items-center justify-center text-dark-950 font-display font-bold text-xl">
+          BS
+        </div>
+        <div>
+          <span class="font-display text-xl font-bold tracking-wider uppercase text-white block leading-none">BS Barbearia</span>
+          <span class="text-[11px] text-gold-400 tracking-widest uppercase">Santo André • BH</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#servicos" class="hover:text-gold-400 transition">Serviços</a>
+        <a href="#diferenciais" class="hover:text-gold-400 transition">Sobre Nós</a>
+        <a href="#avaliacoes" class="hover:text-gold-400 transition">Avaliações</a>
+        <a href="#localizacao" class="hover:text-gold-400 transition">Localização</a>
+      </nav>
+
+      <a href="https://wa.me/5531975086575?text=Ol%C3%A1!%20Vi%20o%20site%20da%20BS%20Barbearia%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold text-sm px-5 py-2.5 rounded-lg transition flex items-center gap-2 shadow-lg shadow-gold-500/10">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span>Agendar Horário</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=80" alt="Interior da Barbearia" class="w-full h-full object-cover opacity-25">
+      <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/80 to-dark-950/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-800 text-xs font-medium text-gold-400 mb-6">
+          <i class="fa-solid fa-star text-gold-400"></i>
+          <span>Nota 5.0 no Google (142 avaliações reais)</span>
+        </div>
+
+        <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight text-white leading-[1.05] mb-6">
+          Corte diferenciado e <span class="text-gold-400">atendimento de respeito.</span>
+        </h1>
+
+        <p class="text-zinc-300 text-lg sm:text-xl leading-relaxed mb-8">
+          Mais que um corte de cabelo ou barba: um ambiente pensado para você relaxar, renovar o visual e sair com a autoestima no topo no coração do Santo André, em Belo Horizonte.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#agendamento" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-8 py-4 rounded-xl text-center transition text-base flex items-center justify-center gap-2">
+            <i class="fa-regular fa-calendar-check"></i>
+            Agendar Agora pelo WhatsApp
+          </a>
+          <a href="#servicos" class="bg-dark-800 hover:bg-zinc-700 text-white border border-zinc-700 font-semibold px-8 py-4 rounded-xl text-center transition text-base">
+            Ver Tabela de Serviços
+          </a>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-zinc-800/80 grid grid-cols-3 gap-4 text-sm">
+          <div>
+            <p class="text-gold-400 font-display text-2xl font-bold">5.0 ★</p>
+            <p class="text-zinc-400 text-xs mt-0.5">Avaliação Máxima</p>
+          </div>
+          <div>
+            <p class="text-white font-display text-2xl font-bold">Até 23:15</p>
+            <p class="text-zinc-400 text-xs mt-0.5">Horário Estendido</p>
+          </div>
+          <div>
+            <p class="text-white font-display text-2xl font-bold">Santo André</p>
+            <p class="text-zinc-400 text-xs mt-0.5">R. Baependi, 15 - BH</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-20 bg-dark-900 border-y border-zinc-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-14">
+        <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Nossos Serviços</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-2">Precisão em cada detalhe</h2>
+        <p class="text-zinc-400 text-sm mt-3">Escolha o serviço ideal para o seu estilo e agende seu horário sem filas.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-dark-950 border border-zinc-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-dark-950 transition">
+              <i class="fa-solid fa-scissors text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 40</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Corte Masculino</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Degradê (fade), social, navalhado ou tesoura. Acabamento impecável adaptado ao formato do seu rosto.</p>
+          <button onclick="selecionarServico('Corte Masculino')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-gold-500 hover:text-dark-950 text-zinc-200 text-sm font-semibold transition">
+            Agendar este serviço
+          </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-dark-950 border border-zinc-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-dark-950 transition">
+              <i class="fa-solid fa-spa text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 35</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Barba Terapia</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Alinhamento completo na navalha com toalha quente, óleo hidratante e pós-barba refrescante.</p>
+          <button onclick="selecionarServico('Barba Terapia')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-gold-500 hover:text-dark-950 text-zinc-200 text-sm font-semibold transition">
+            Agendar este serviço
+          </button>
+        </div>
+
+        <!-- Card 3 (Destaque) -->
+        <div class="bg-dark-950 border-2 border-gold-500 rounded-2xl p-6 transition relative group">
+          <span class="absolute -top-3 right-6 bg-gold-500 text-dark-950 text-[11px] font-bold uppercase px-3 py-0.5 rounded-full">Mais Pedido</span>
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-400">
+              <i class="fa-solid fa-crown text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 70</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Combo Corte + Barba</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">O pacote completo para renovar o visual com corte personalizado, barba na toalha quente e sobrancelha.</p>
+          <button onclick="selecionarServico('Combo Corte + Barba')" class="w-full py-2.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-dark-950 text-sm font-bold transition">
+            Agendar Combo
+          </button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-dark-950 border border-zinc-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-dark-950 transition">
+              <i class="fa-solid fa-eye text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 15</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Sobrancelha</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Limpeza e alinhamento natural na navalha ou pinça para valorizar o olhar sem perder a naturalidade.</p>
+          <button onclick="selecionarServico('Sobrancelha')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-gold-500 hover:text-dark-950 text-zinc-200 text-sm font-semibold transition">
+            Agendar este serviço
+          </button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-dark-950 border border-zinc-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-dark-950 transition">
+              <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 50</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Pigmentação / Acabamento</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Realce dos contornos da barba ou cabelo para um visual marcante, alinhado e duradouro.</p>
+          <button onclick="selecionarServico('Pigmentação / Acabamento')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-gold-500 hover:text-dark-950 text-zinc-200 text-sm font-semibold transition">
+            Agendar este serviço
+          </button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-dark-950 border border-zinc-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-dark-950 transition">
+              <i class="fa-solid fa-child-reaching text-xl"></i>
+            </div>
+            <span class="font-display text-2xl font-bold text-gold-400">R$ 35</span>
+          </div>
+          <h3 class="font-display text-xl font-bold uppercase text-white mb-2">Corte Infantil</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Atendimento paciente, atencioso e cuidadoso para os pequenos saírem com estilo.</p>
+          <button onclick="selecionarServico('Corte Infantil')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-gold-500 hover:text-dark-950 text-zinc-200 text-sm font-semibold transition">
+            Agendar este serviço
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais & Agendamento Rápido -->
+  <section id="agendamento" class="py-20 bg-dark-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div id="diferenciais">
+        <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Por que escolher a BS?</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-2 mb-6">
+          Atendimento atencioso e horário flexível para sua rotina
+        </h2>
+        <p class="text-zinc-400 text-base leading-relaxed mb-8">
+          Sabemos que a correria do dia a dia nem sempre permite cortar o cabelo em horário comercial. Na BS Barbearia você encontra atendimento até mais tarde, ambiente climatizado e profissionais que realmente ouvem o que você quer.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">Aberto até 23:15</h4>
+              <p class="text-zinc-400 text-sm">Ideal para quem sai tarde do trabalho ou da faculdade e não abre mão de estar alinhado.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">5.0 Estrelas no Google</h4>
+              <p class="text-zinc-400 text-sm">Mais de 140 clientes satisfeitos recomendando a qualidade do corte e a resenha do ambiente.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">Fácil Acesso no Santo André</h4>
+              <p class="text-zinc-400 text-sm">Localizada na Rua Baependi, 15 — ponto estratégico em Belo Horizonte.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário de Agendamento que envia direto pro WhatsApp -->
+      <div class="bg-dark-900 border border-zinc-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Agende seu Horário</h3>
+        <p class="text-zinc-400 text-sm mb-6">Preencha abaixo para enviar sua solicitação direto no WhatsApp da barbearia.</p>
+
+        <form id="formAgendamento" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Seu Nome</label>
+            <input type="text" id="clienteNome" required placeholder="Ex: Lucas Henrique" class="w-full bg-dark-950 border border-zinc-800 focus:border-gold-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Serviço Desejado</label>
+            <select id="clienteServico" class="w-full bg-dark-950 border border-zinc-800 focus:border-gold-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+              <option value="Combo Corte + Barba">Combo Corte + Barba (R$ 70)</option>
+              <option value="Corte Masculino">Corte Masculino (R$ 40)</option>
+              <option value="Barba Terapia">Barba Terapia (R$ 35)</option>
+              <option value="Sobrancelha">Sobrancelha (R$ 15)</option>
+              <option value="Pigmentação / Acabamento">Pigmentação / Acabamento (R$ 50)</option>
+              <option value="Corte Infantil">Corte Infantil (R$ 35)</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Dia Preferido</label>
+              <input type="date" id="clienteData" required class="w-full bg-dark-950 border border-zinc-800 focus:border-gold-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Horário Aproximado</label>
+              <input type="time" id="clienteHora" required class="w-full bg-dark-950 border border-zinc-800 focus:border-gold-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold py-4 rounded-xl transition flex items-center justify-center gap-2 text-sm mt-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Confirmar via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avaliações -->
+  <section id="avaliacoes" class="py-20 bg-dark-900 border-y border-zinc-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Prova Social</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-2">O que nossos clientes dizem</h2>
+        </div>
+        <div class="flex items-center gap-3 bg-dark-950 border border-zinc-800 px-4 py-2.5 rounded-xl">
+          <span class="font-display text-2xl font-bold text-white">5.0</span>
+          <div class="text-gold-400 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-xs text-zinc-400">(142 avaliações no Google)</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-dark-950 border border-zinc-800 p-6 rounded-2xl">
+          <div class="text-gold-400 text-xs mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-zinc-300 text-sm italic mb-4">"Mano atencioso gente boa d+ recomendo, corte diferenciado..."</p>
+          <p class="text-xs font-bold text-white">Cliente Verificado • Google Maps</p>
+        </div>
+
+        <div class="bg-dark-950 border border-zinc-800 p-6 rounded-2xl">
+          <div class="text-gold-400 text-xs mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-zinc-300 text-sm italic mb-4">"Melhor barbearia da região do Santo André. Acabamento perfeito na navalha e horário super flexível."</p>
+          <p class="text-xs font-bold text-white">Cliente Verificado • Google Maps</p>
+        </div>
+
+        <div class="bg-dark-950 border border-zinc-800 p-6 rounded-2xl">
+          <div class="text-gold-400 text-xs mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-zinc-300 text-sm italic mb-4">"Ambiente limpo, resenha boa e preço justo pelo nível de entrega. Virei cliente fiel."</p>
+          <p class="text-xs font-bold text-white">Cliente Verificado • Google Maps</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização e Contato -->
+  <section id="localizacao" class="py-20 bg-dark-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+        <div class="bg-dark-900 border border-zinc-800 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Onde Estamos</span>
+            <h2 class="font-display text-3xl font-bold uppercase text-white mt-2 mb-6">Venha dar um trato no visual</h2>
+
+            <div class="space-y-5 text-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-map-pin text-gold-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Endereço</p>
+                  <p class="text-zinc-400">R. Baependi, 15 - Santo André, Belo Horizonte - MG, 31210-500</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-brands fa-whatsapp text-gold-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Telefone / WhatsApp</p>
+                  <a href="https://wa.me/5531975086575" target="_blank" class="text-zinc-400 hover:text-gold-400 transition">(31) 97508-6575</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-regular fa-clock text-gold-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Funcionamento</p>
+                  <p class="text-zinc-400">Aberto até 23:15 • Atendimento com hora marcada ou encaixe</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-zinc-800 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=BS+Barbearia+R.+Baependi,+15+-+Santo+Andre,+Belo+Horizonte+-+MG" target="_blank" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold px-4 py-3 rounded-lg transition flex items-center gap-2">
+              <i class="fa-solid fa-diamond-turn-right text-gold-400"></i>
+              Abrir Rotas no Google Maps
+            </a>
+            <a href="https://instagram.com" target="_blank" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold px-4 py-3 rounded-lg transition flex items-center gap-2">
+              <i class="fa-brands fa-instagram text-gold-400"></i>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa Incorporado -->
+        <div class="rounded-2xl overflow-hidden border border-zinc-800 min-h-[340px]">
+          <iframe
+            src="https://maps.google.com/maps?q=R.%20Baependi,%2015%20-%20Santo%20Andr%C3%A9,%20Belo%20Horizonte%20-%20MG&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0; min-height: 340px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark-950 border-t border-zinc-900 py-8 text-center text-xs text-zinc-500">
+    <div class="max-w-6xl mx-auto px-4">
+      <p class="font-display text-sm text-zinc-300 uppercase tracking-wider mb-1">BS Barbearia</p>
+      <p>R. Baependi, 15 - Santo André, Belo Horizonte - MG • (31) 97508-6575</p>
+    </div>
+  </footer>
+
+  <!-- Script de Agendamento Inteligente -->
+  <script>
+    // Preenche o select quando o cliente clica em "Agendar este serviço" nos cards
+    function selecionarServico(nomeServico) {
+      const select = document.getElementById('clienteServico');
+      select.value = nomeServico;
+      document.getElementById('agendamento').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('clienteNome').focus();
+    }
+
+    // Monta a mensagem e redireciona para o WhatsApp da BS Barbearia
+    document.getElementById('formAgendamento').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('clienteNome').value;
+      const servico = document.getElementById('clienteServico').value;
+      const dataInput = document.getElementById('clienteData').value;
+      const hora = document.getElementById('clienteHora').value;
+
+      // Formata data de AAAA-MM-DD para DD/MM/AAAA
+      const partesData = dataInput.split('-');
+      const dataFormatada = partesData.length === 3 ? `${partesData[2]}/${partesData[1]}/${partesData[0]}` : dataInput;
+
+      const mensagem = `Olá, BS Barbearia! Gostaria de agendar um horário:\n\n` +
+                       `*Nome:* ${nome}\n` +
+                       `*Serviço:* ${servico}\n` +
+                       `*Data:* ${dataFormatada}\n` +
+                       `*Horário:* ${hora}`;
+
+      const numeroWhatsApp = '5531975086575';
+      const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
